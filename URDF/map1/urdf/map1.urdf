@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="map1">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="0.0323779193954028 -0.0618232879687113 0.168313985338916"
+        rpy="0 0 0" />
+      <mass
+        value="2321.07938731948" />
+      <inertia
+        ixx="1977.8684146691"
+        ixy="8.68508328432444"
+        ixz="-9.92926487184911"
+        iyy="1823.54749987584"
+        iyz="18.9567553949755"
+        izz="3723.43765577732" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://map1/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://map1/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

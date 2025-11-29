@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="chasis_1">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="0.00726252329587629 -0.00282664965877122 0.0584538989504735"
+        rpy="0 0 0" />
+      <mass
+        value="0.535850017624537" />
+      <inertia
+        ixx="0.000430201510124318"
+        ixy="-3.91358264530608E-06"
+        ixz="-6.36527580963878E-06"
+        iyy="0.00159003067048284"
+        iyz="-1.54346691545763E-05"
+        izz="0.00199196970867392" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://chasis_1/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://chasis_1/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="banh_trai_1">
+    <inertial>
+      <origin
+        xyz="-1.86050004291616E-08 -1.30990240876372E-09 -0.0118729876167312"
+        rpy="0 0 0" />
+      <mass
+        value="0.166945647910539" />
+      <inertia
+        ixx="6.72964133983722E-05"
+        ixy="5.9563926817275E-12"
+        ixz="3.27465299550468E-12"
+        iyy="6.72926792162855E-05"
+        iyz="2.65343147980126E-13"
+        izz="0.000113206411536851" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://chasis_1/meshes/banh_trai_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://chasis_1/meshes/banh_trai_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="banh_trai_1_joint"
+    type="continuous">
+    <origin
+      xyz="0.067544 0.084059 0.02113"
+      rpy="0.1027 -1.5324 -1.6701" />
+    <parent
+      link="base_link" />
+    <child
+      link="banh_trai_1" />
+    <axis
+      xyz="0 0 1" />
+    <dynamics
+      damping="0.1"
+      friction="0.1" />
+  </joint>
+  <link
+    name="banh_phai_1">
+    <inertial>
+      <origin
+        xyz="1.86023230153154E-08 -1.3111953744982E-09 0.0118729876167987"
+        rpy="0 0 0" />
+      <mass
+        value="0.166945647929109" />
+      <inertia
+        ixx="6.72964133979199E-05"
+        ixy="-5.95599189069786E-12"
+        ixz="3.26428307606331E-12"
+        iyy="6.72926792220345E-05"
+        iyz="-2.58873334232172E-13"
+        izz="0.000113206411543718" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://chasis_1/meshes/banh_phai_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://chasis_1/meshes/banh_phai_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="banh_phai_1_joint"
+    type="continuous">
+    <origin
+      xyz="0.068127 -0.084958 0.014678"
+      rpy="0.1027 -1.5324 -1.6701" />
+    <parent
+      link="base_link" />
+    <child
+      link="banh_phai_1" />
+    <axis
+      xyz="0 0 1" />
+    <dynamics
+      damping="0.1"
+      friction="0.1" />
+  </joint>
+  <link
+    name="banh_trai_2">
+    <inertial>
+      <origin
+        xyz="1.86046791306183E-08 1.309391928217E-09 -0.0118729876183041"
+        rpy="0 0 0" />
+      <mass
+        value="0.166945647938559" />
+      <inertia
+        ixx="6.7296413394435E-05"
+        ixy="5.95652967734238E-12"
+        ixz="-3.28007810515954E-12"
+        iyy="6.72926792130323E-05"
+        iyz="-2.64611278980685E-13"
+        izz="0.00011320641155296" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://chasis_1/meshes/banh_trai_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://chasis_1/meshes/banh_trai_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="banh_trai_2_joint"
+    type="continuous">
+    <origin
+      xyz="-0.069373 0.083608 0.020592"
+      rpy="0.1027 -1.5324 -1.6701" />
+    <parent
+      link="base_link" />
+    <child
+      link="banh_trai_2" />
+    <axis
+      xyz="0 0 1" />
+    <dynamics
+      damping="0.1"
+      friction="0.1" />
+  </joint>
+  <link
+    name="banh_phai_2">
+    <inertial>
+      <origin
+        xyz="-1.86020467918269E-08 1.31066735242769E-09 0.0118729876181669"
+        rpy="0 0 0" />
+      <mass
+        value="0.166945647952519" />
+      <inertia
+        ixx="6.72964133945116E-05"
+        ixy="-5.95589682864018E-12"
+        ixz="-3.26957069342435E-12"
+        iyy="6.72926792186948E-05"
+        iyz="2.58696472903271E-13"
+        izz="0.00011320641155708" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://chasis_1/meshes/banh_phai_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://chasis_1/meshes/banh_phai_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="banh_phai_2_joint"
+    type="continuous">
+    <origin
+      xyz="-0.068801 -0.082196 0.014262"
+      rpy="0.1027 -1.5324 -1.6701" />
+    <parent
+      link="base_link" />
+    <child
+      link="banh_phai_2" />
+    <axis
+      xyz="0 0 1" />
+    <dynamics
+      damping="0.1"
+      friction="0.1" />
+  </joint>
+</robot>
